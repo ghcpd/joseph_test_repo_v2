@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Schedule App</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Schedule</h1>
+  <section id="create-section">
+  <h2>Create Event</h2>
+    <form id="event-form">
+  <input type="text" id="title" placeholder="Title" required />
+      <input type="datetime-local" id="start_time" required />
+      <input type="datetime-local" id="end_time" required />
+  <input type="text" id="location" placeholder="Location" />
+      <input type="color" id="color" value="#2196f3" />
+  <textarea id="description" placeholder="Description"></textarea>
+  <button type="submit">Save</button>
+    </form>
+  </section>
+
+  <section id="filter-section">
+  <h2>Filter</h2>
+  <input type="text" id="keyword" placeholder="Keyword" />
+  <button id="filter-btn">Search</button>
+  </section>
+
+  <section>
+  <h2>Events</h2>
+    <ul id="events"></ul>
+  </section>
+
+  <template id="event-item-template">
+    <li class="event-item">
+      <div class="info">
+        <span class="title"></span>
+        <span class="time"></span>
+      </div>
+      <div class="actions">
+  <button class="edit-btn">Edit</button>
+  <button class="delete-btn">Delete</button>
+      </div>
+      <div class="details hidden">
+        <div class="desc"></div>
+        <div class="location"></div>
+      </div>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
